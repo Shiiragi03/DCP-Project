@@ -1,11 +1,12 @@
 import pandas as pd
+import matplotlib.pyplot as plt
+
 
 df = pd.read_csv("data/data.csv")
 
-col = list(df.columns)
 
-for i in col:
-    print(i)
-
-print(df["duration_minutes"].mean())
-
+plt.bar(df["subject"], df["duration_minutes"])
+plt.xlabel("Subject")
+plt.ylabel("Duration (minutes)")
+plt.title("Study duration")
+plt.show()
