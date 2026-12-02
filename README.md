@@ -80,7 +80,7 @@ The menu allows users to:
 
 ## Visualisations
 ### Average Study Duration by Subject
-![average_study_duration_by_subject.png]images/average_study_duration_by_subject.png
+![average_study_duration_by_subject.png](images/average_study_duration_by_subject.png)
 
 ### Average Distractions by Location
-![average_distractions_by_location.png]images/average_distractions_by_location.png
+![average_distractions_by_location.png](images/average_distractions_by_location.png)
