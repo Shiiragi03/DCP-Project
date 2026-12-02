@@ -4,6 +4,9 @@ import matplotlib.pyplot as plt
 
 #function about average study duration by subject
 def average_study_duration_by_subject(df):
+    plt.figure(figsize=(15, 6))
+
+
     avg_duration = df.groupby("subject")["duration_minutes"].mean()
     plt.bar(avg_duration.index, avg_duration.values)
     plt.xlabel("Subject")
@@ -34,21 +37,12 @@ def duration_vs_distractions(df):
 
 #function about sessions by subject
 def sessions_by_subject(df):
-    sessions = df["subject"].value_counts()
-    plt.bar(sessions.index, sessions.values)
-    plt.xlabel("Subject")
-    plt.ylabel("Number of Sessions")
-    plt.title("Number of Study Sessions by Subject")
-    plt.savefig("images/sessions_by_subject.png")
-    plt.show()
+    plt.figure(figsize=(20, 6))
 
-#function about sessions by subject
-def sessions_by_subject(df):
     sessions = df["subject"].value_counts()
     plt.bar(sessions.index, sessions.values)
     plt.xlabel("Subject")
     plt.ylabel("Number of Sessions")
     plt.title("Number of Study Sessions by Subject")
     plt.savefig("images/sessions_by_subject.png")
-    plt.show()
     plt.show()
