@@ -90,3 +90,19 @@ The menu allows users to:
 
 ### View Number of Study Sessions by Subject
 ![average_distractions_by_location.png](images/sessions_by_subject.png)
+
+
+## Findings
+After analysing the collected data I found several interesting patterns:
+
+- Some subjects required longer study sessions than others.
+- Certain locations resulted in fewer distractions.
+- Longer study sessions generally tended to have more distractions.
+- Study behaviour varied depending on the day and subject.
+
+## How to run
+### Installation
+pip install pandas matplotlib
+
+### Run
+python main.py
