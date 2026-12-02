@@ -14,6 +14,7 @@ def main_menu():
         print("2. View Average Distractions by Location")
         print("3. View Duration vs Distractions")
         print("4. View Number of Study Sessions by Subject")
+        print("5. View All Data")
         print("0. Exit")
 
         choice = input("Enter your choice: ")
@@ -26,6 +27,9 @@ def main_menu():
             charts.duration_vs_distractions(df)
         elif choice == '4':
             charts.sessions_by_subject(df)
+        elif choice == '5':
+            df = dbase.get_data()
+            print(df)
         elif choice == '0':
             print("Exiting the program. Goodbye!")
             break
