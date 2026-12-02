@@ -84,3 +84,9 @@ The menu allows users to:
 
 ### Average Distractions by Location
 ![average_distractions_by_location.png](images/average_distractions_by_location.png)
+
+### Duration vs Distractions
+![duration_vs_distractions.png](images/duration_vs_distractions.png)
+
+### View Number of Study Sessions by Subject
+![average_distractions_by_location.png](images/sessions_by_subject.png)

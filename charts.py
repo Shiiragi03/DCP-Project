@@ -37,7 +37,7 @@ def duration_vs_distractions(df):
 
 #function about sessions by subject
 def sessions_by_subject(df):
-    plt.figure(figsize=(20, 6))
+    plt.figure(figsize=(25, 6))
 
     sessions = df["subject"].value_counts()
     plt.bar(sessions.index, sessions.values)
