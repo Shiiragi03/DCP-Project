@@ -1,17 +1,17 @@
-import mysqlite3
-
-import df_conn
+import sqlite3
+import pandas as pd
 
 
 
 def connect_data():
-    conn = mysqlite3.connect("database/studydata.db")
+    conn = sqlite3.connect("database/studydata.db")
     return conn
 
 def create_table():
     conn = connect_data()
+    cursor = conn.cursor()
 
-    conn.execute('''
+    cursor.execute('''
         CREATE TABLE IF NOT EXISTS study_sessions (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             date TEXT,
@@ -27,9 +27,16 @@ def create_table():
 
 
 def load_from_csv():
-    df = df_conn.read_data()
     conn = connect_data()
 
-    df.to_sql('study_sessions', conn, if_exists='replace', index=False)
+    df = pd.read_csv("data/data.csv")
 
+    df.to_sql("study_sessions", conn, if_exists="replace", index=False)
     conn.close()
+
+
+def get_data():
+    conn = connect_data()
+    df = pd.read_sql("SELECT * FROM study_sessions", conn)
+    conn.close()
+    return df

@@ -1,9 +1,10 @@
 import charts
-import df_conn
+import dbase
 
-df = df_conn.read_data()
+
 #main menu
 def main_menu():
+    df = dbase.get_data()
     while True:
         print('\n')
         print("====================================")
