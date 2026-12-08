@@ -40,3 +40,15 @@ def get_data():
     df = pd.read_sql("SELECT * FROM study_sessions", conn)
     conn.close()
     return df
+
+def insert_data(date, start_time, subject, duration_minutes, distractions_number, location):
+    conn = connect_data()
+    cursor = conn.cursor()
+
+    cursor.execute('''
+        INSERT INTO study_sessions (date, start_time, subject, duration_minutes, distractions_number, location)
+        VALUES (?, ?, ?, ?, ?, ?)
+    ''', (date, start_time, subject, duration_minutes, distractions_number, location))
+
+    conn.commit()
+    conn.close()
